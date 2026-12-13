@@ -71,7 +71,7 @@ CurrencyWeatherTool.Tests/
 
 Clone the repository:
 
-    git clone YOUR_REPOSITORY_URL
+    git clone https://github.com/vernonchunga/CurrencyWeatherTool.git
 
 Navigate to the project directory:
 
